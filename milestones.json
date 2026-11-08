@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-01",
+  "generated": "2026-11-08",
   "java_version": "26.3",
   "java_advancement_count": 127,
   "bedrock_achievement_count": 137,
@@ -3154,7 +3154,7 @@
     },
     {
       "id": "what_goes_around_comes_around",
-      "milestone": "What Goes Around Comes Around",
+      "milestone": "What goes around comes around",
       "editions": [
         "bedrock"
       ],
@@ -3162,7 +3162,7 @@
       "bedrock": {
         "id": "what_goes_around_comes_around",
         "category": "other",
-        "gamerscore": 0,
+        "gamerscore": 10,
         "trophy_type": "Bronze"
       }
     }

@@ -2,7 +2,7 @@
   "source": "https://minecraft.wiki/w/Achievement",
   "source_license": "CC BY-NC-SA 3.0",
   "translation_source": "https://github.com/Mojang/bedrock-samples",
-  "fetched": "2026-11-01",
+  "fetched": "2026-11-08",
   "locales": [
     "bg_BG",
     "cs_CZ",
@@ -4424,7 +4424,7 @@
       "id": "what_goes_around_comes_around",
       "title": {
         "localized": {
-          "en_US": "What Goes Around Comes Around"
+          "en_US": "What goes around comes around"
         }
       },
       "description": {
@@ -4433,7 +4433,7 @@
         }
       },
       "actual_requirements": null,
-      "gamerscore": 0,
+      "gamerscore": 10,
       "trophy_type": "Bronze",
       "rewards": null,
       "category": "other",
