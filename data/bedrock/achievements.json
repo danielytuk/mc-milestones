@@ -2,7 +2,7 @@
   "source": "https://minecraft.wiki/w/Achievement",
   "source_license": "CC BY-NC-SA 3.0",
   "translation_source": "https://github.com/Mojang/bedrock-samples",
-  "fetched": "2026-11-08",
+  "fetched": "2026-11-22",
   "locales": [
     "bg_BG",
     "cs_CZ",
@@ -2714,7 +2714,7 @@
           "en_US": "Place 9 fully explored, adjacent maps into 9 item frames in a 3 by 3 square."
         }
       },
-      "actual_requirements": "The item frames have to be on a 3×3 flat wall; not on the floor nor ceiling. Level 0 maps are the easiest and fastest.",
+      "actual_requirements": "The item frames have to be on a 3×3 flat wall; not on the floor nor ceiling. Level 0 maps are the easiest and fastest. Glow item frames also work.",
       "gamerscore": 40,
       "trophy_type": "Silver",
       "rewards": null,
@@ -2904,7 +2904,7 @@
           "en_US": "Dry a sponge in a furnace"
         }
       },
-      "actual_requirements": null,
+      "actual_requirements": "Pick up a sponge from a furnace output.",
       "gamerscore": 15,
       "trophy_type": "Bronze",
       "rewards": null,
@@ -4184,7 +4184,7 @@
           "zh_TW": "殺死凋靈"
         }
       },
-      "actual_requirements": "Be within a 100.9×100.9×203.5 cuboid centered on the Wither when it drops the nether star.",
+      "actual_requirements": "Be within a 100.9×100.9×203.5 cuboid centered on the Wither when it drops the nether star. The player must have dealt some damage to the Wither to get the achievement.",
       "gamerscore": 40,
       "trophy_type": "Silver",
       "rewards": null,
