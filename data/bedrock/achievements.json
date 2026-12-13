@@ -2,7 +2,7 @@
   "source": "https://minecraft.wiki/w/Achievement",
   "source_license": "CC BY-NC-SA 3.0",
   "translation_source": "https://github.com/Mojang/bedrock-samples",
-  "fetched": "2026-12-06",
+  "fetched": "2026-12-13",
   "locales": [
     "bg_BG",
     "cs_CZ",
@@ -38,63 +38,6 @@
   "translated_count": 31,
   "untranslated_count": 106,
   "achievements": [
-    {
-      "id": "awarded_all_trophies",
-      "title": {
-        "localized": {
-          "en_US": "Awarded all trophies"
-        }
-      },
-      "description": {
-        "localized": {
-          "en_US": "All trophies have been awarded."
-        }
-      },
-      "actual_requirements": "Automatically obtained when the first 50‌ trophies have been obtained.",
-      "gamerscore": 0,
-      "trophy_type": "Platinum",
-      "rewards": null,
-      "category": "playstation_only",
-      "category_display": "PlayStation only"
-    },
-    {
-      "id": "music_to_my_ears",
-      "title": {
-        "localized": {
-          "en_US": "Music to my Ears"
-        }
-      },
-      "description": {
-        "localized": {
-          "en_US": "Play a music disc in a Jukebox."
-        }
-      },
-      "actual_requirements": null,
-      "gamerscore": 0,
-      "trophy_type": "Bronze",
-      "rewards": null,
-      "category": "playstation_only",
-      "category_display": "PlayStation only"
-    },
-    {
-      "id": "change_of_sheets",
-      "title": {
-        "localized": {
-          "en_US": "Change of Sheets"
-        }
-      },
-      "description": {
-        "localized": {
-          "en_US": "Dye your bed a different color."
-        }
-      },
-      "actual_requirements": null,
-      "gamerscore": 0,
-      "trophy_type": "Bronze",
-      "rewards": null,
-      "category": "playstation_only",
-      "category_display": "PlayStation only"
-    },
     {
       "id": "taking_inventory",
       "title": {
@@ -4438,6 +4381,63 @@
       "rewards": null,
       "category": "other",
       "category_display": "Other"
+    },
+    {
+      "id": "awarded_all_trophies",
+      "title": {
+        "localized": {
+          "en_US": "Awarded all trophies"
+        }
+      },
+      "description": {
+        "localized": {
+          "en_US": "All trophies have been awarded."
+        }
+      },
+      "actual_requirements": "Automatically obtained when the first 50‌ trophies have been obtained.",
+      "gamerscore": 0,
+      "trophy_type": "Platinum",
+      "rewards": null,
+      "category": "playstation_trophies",
+      "category_display": "PlayStation Trophies"
+    },
+    {
+      "id": "music_to_my_ears",
+      "title": {
+        "localized": {
+          "en_US": "Music to my Ears"
+        }
+      },
+      "description": {
+        "localized": {
+          "en_US": "Play a music disc in a Jukebox."
+        }
+      },
+      "actual_requirements": null,
+      "gamerscore": 0,
+      "trophy_type": "Bronze",
+      "rewards": null,
+      "category": "playstation_trophies",
+      "category_display": "PlayStation Trophies"
+    },
+    {
+      "id": "change_of_sheets",
+      "title": {
+        "localized": {
+          "en_US": "Change of Sheets"
+        }
+      },
+      "description": {
+        "localized": {
+          "en_US": "Dye your bed a different color."
+        }
+      },
+      "actual_requirements": null,
+      "gamerscore": 0,
+      "trophy_type": "Bronze",
+      "rewards": null,
+      "category": "playstation_trophies",
+      "category_display": "PlayStation Trophies"
     }
   ]
 }

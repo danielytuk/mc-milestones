@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-06",
-  "java_version": "26.3",
-  "java_advancement_count": 127,
+  "generated": "2026-12-13",
+  "java_version": "26.4",
+  "java_advancement_count": 128,
   "bedrock_achievement_count": 137,
-  "total_milestones": 226,
-  "matched_count": 42,
-  "java_only_count": 87,
-  "bedrock_only_count": 97,
+  "total_milestones": 224,
+  "matched_count": 45,
+  "java_only_count": 85,
+  "bedrock_only_count": 94,
   "milestones": [
     {
       "id": "adventuring_time",
@@ -294,6 +294,24 @@
         "category": "gear_up",
         "gamerscore": 30,
         "trophy_type": "Gold"
+      }
+    },
+    {
+      "id": "what_goes_around_comes_around",
+      "milestone": "What Goes Around Comes Around",
+      "editions": [
+        "java",
+        "bedrock"
+      ],
+      "java": {
+        "id": "minecraft:adventure/what_goes_around_comes_around",
+        "category": "adventure"
+      },
+      "bedrock": {
+        "id": "what_goes_around_comes_around",
+        "category": "other",
+        "gamerscore": 10,
+        "trophy_type": "Bronze"
       }
     },
     {
@@ -585,6 +603,24 @@
       }
     },
     {
+      "id": "uh_oh",
+      "milestone": "Uh-Oh",
+      "editions": [
+        "java",
+        "bedrock"
+      ],
+      "java": {
+        "id": "minecraft:husbandry/uh_oh",
+        "category": "husbandry"
+      },
+      "bedrock": {
+        "id": "uh_oh",
+        "category": "other",
+        "gamerscore": 10,
+        "trophy_type": "Bronze"
+      }
+    },
+    {
       "id": "local_brewery",
       "milestone": "Local Brewery",
       "editions": [
@@ -600,6 +636,24 @@
         "category": "culinary_exploits",
         "gamerscore": 15,
         "trophy_type": "Bronze"
+      }
+    },
+    {
+      "id": "oooh_shiny",
+      "milestone": "Oooh, Shiny!",
+      "editions": [
+        "java",
+        "bedrock"
+      ],
+      "java": {
+        "id": "minecraft:nether/distract_piglin",
+        "category": "nether"
+      },
+      "bedrock": {
+        "id": "oooh_shiny",
+        "category": "nether",
+        "gamerscore": 30,
+        "trophy_type": "Silver"
       }
     },
     {
@@ -1413,18 +1467,6 @@
       "bedrock": null
     },
     {
-      "id": "uh_oh",
-      "milestone": "Uh Oh",
-      "editions": [
-        "java"
-      ],
-      "java": {
-        "id": "minecraft:husbandry/uh_oh",
-        "category": "husbandry"
-      },
-      "bedrock": null
-    },
-    {
       "id": "wax_off",
       "milestone": "Wax Off",
       "editions": [
@@ -1516,18 +1558,6 @@
       ],
       "java": {
         "id": "minecraft:nether/create_full_beacon",
-        "category": "nether"
-      },
-      "bedrock": null
-    },
-    {
-      "id": "oh_shiny",
-      "milestone": "Oh Shiny",
-      "editions": [
-        "java"
-      ],
-      "java": {
-        "id": "minecraft:nether/distract_piglin",
         "category": "nether"
       },
       "bedrock": null
@@ -1807,48 +1837,6 @@
         "category": "story"
       },
       "bedrock": null
-    },
-    {
-      "id": "awarded_all_trophies",
-      "milestone": "Awarded all trophies",
-      "editions": [
-        "bedrock"
-      ],
-      "java": null,
-      "bedrock": {
-        "id": "awarded_all_trophies",
-        "category": "playstation_only",
-        "gamerscore": 0,
-        "trophy_type": "Platinum"
-      }
-    },
-    {
-      "id": "music_to_my_ears",
-      "milestone": "Music to my Ears",
-      "editions": [
-        "bedrock"
-      ],
-      "java": null,
-      "bedrock": {
-        "id": "music_to_my_ears",
-        "category": "playstation_only",
-        "gamerscore": 0,
-        "trophy_type": "Bronze"
-      }
-    },
-    {
-      "id": "change_of_sheets",
-      "milestone": "Change of Sheets",
-      "editions": [
-        "bedrock"
-      ],
-      "java": null,
-      "bedrock": {
-        "id": "change_of_sheets",
-        "category": "playstation_only",
-        "gamerscore": 0,
-        "trophy_type": "Bronze"
-      }
     },
     {
       "id": "taking_inventory",
@@ -3041,20 +3029,6 @@
       }
     },
     {
-      "id": "oooh_shiny",
-      "milestone": "Oooh, shiny!",
-      "editions": [
-        "bedrock"
-      ],
-      "java": null,
-      "bedrock": {
-        "id": "oooh_shiny",
-        "category": "nether",
-        "gamerscore": 30,
-        "trophy_type": "Silver"
-      }
-    },
-    {
       "id": "hot_tourist_destination",
       "milestone": "Hot tourist destination",
       "editions": [
@@ -3139,30 +3113,44 @@
       }
     },
     {
-      "id": "uh_oh",
-      "milestone": "Uh-oh.",
+      "id": "awarded_all_trophies",
+      "milestone": "Awarded all trophies",
       "editions": [
         "bedrock"
       ],
       "java": null,
       "bedrock": {
-        "id": "uh_oh",
-        "category": "other",
-        "gamerscore": 10,
+        "id": "awarded_all_trophies",
+        "category": "playstation_trophies",
+        "gamerscore": 0,
+        "trophy_type": "Platinum"
+      }
+    },
+    {
+      "id": "music_to_my_ears",
+      "milestone": "Music to my Ears",
+      "editions": [
+        "bedrock"
+      ],
+      "java": null,
+      "bedrock": {
+        "id": "music_to_my_ears",
+        "category": "playstation_trophies",
+        "gamerscore": 0,
         "trophy_type": "Bronze"
       }
     },
     {
-      "id": "what_goes_around_comes_around",
-      "milestone": "What goes around comes around",
+      "id": "change_of_sheets",
+      "milestone": "Change of Sheets",
       "editions": [
         "bedrock"
       ],
       "java": null,
       "bedrock": {
-        "id": "what_goes_around_comes_around",
-        "category": "other",
-        "gamerscore": 10,
+        "id": "change_of_sheets",
+        "category": "playstation_trophies",
+        "gamerscore": 0,
         "trophy_type": "Bronze"
       }
     }
@@ -3223,7 +3211,6 @@
       "minecraft:husbandry/tactical_fishing",
       "minecraft:husbandry/tadpole_in_a_bucket",
       "minecraft:husbandry/tame_an_animal",
-      "minecraft:husbandry/uh_oh",
       "minecraft:husbandry/wax_off",
       "minecraft:husbandry/wax_on",
       "minecraft:husbandry/whole_pack",
@@ -3232,7 +3219,6 @@
       "minecraft:nether/charge_respawn_anchor",
       "minecraft:nether/create_beacon",
       "minecraft:nether/create_full_beacon",
-      "minecraft:nether/distract_piglin",
       "minecraft:nether/explore_nether",
       "minecraft:nether/fast_travel",
       "minecraft:nether/find_bastion",
@@ -3258,9 +3244,6 @@
       "minecraft:story/shiny_gear"
     ],
     "bedrock_only": [
-      "awarded_all_trophies",
-      "music_to_my_ears",
-      "change_of_sheets",
       "taking_inventory",
       "getting_wood",
       "benchmaking",
@@ -3346,15 +3329,15 @@
       "overkill",
       "feeling_ill",
       "into_the_nether",
-      "oooh_shiny",
       "hot_tourist_destination",
       "the_beaconator",
       "the_beginning",
       "the_beginning",
       "super_sonic",
       "organizational_wizard",
-      "uh_oh",
-      "what_goes_around_comes_around"
+      "awarded_all_trophies",
+      "music_to_my_ears",
+      "change_of_sheets"
     ]
   }
 }
