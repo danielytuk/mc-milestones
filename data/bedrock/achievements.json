@@ -2,7 +2,7 @@
   "source": "https://minecraft.wiki/w/Achievement",
   "source_license": "CC BY-NC-SA 3.0",
   "translation_source": "https://github.com/Mojang/bedrock-samples",
-  "fetched": "2026-12-13",
+  "fetched": "2026-12-20",
   "locales": [
     "bg_BG",
     "cs_CZ",
@@ -4334,7 +4334,7 @@
       },
       "description": {
         "localized": {
-          "en_US": "Hit five mobs in the same Charge attack using the Spear."
+          "en_US": "Hit five mobs in the same Charge attack using the Spear"
         }
       },
       "actual_requirements": "Armor stands and players also count for this achievement as they are technically mobs.",
@@ -4372,7 +4372,7 @@
       },
       "description": {
         "localized": {
-          "en_US": "Kill a Frozen using an Ice Ball."
+          "en_US": "Kill a Frozen using an Ice Ball"
         }
       },
       "actual_requirements": null,
