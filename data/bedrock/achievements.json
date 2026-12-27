@@ -2,7 +2,7 @@
   "source": "https://minecraft.wiki/w/Achievement",
   "source_license": "CC BY-NC-SA 3.0",
   "translation_source": "https://github.com/Mojang/bedrock-samples",
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-27",
   "locales": [
     "bg_BG",
     "cs_CZ",
@@ -4372,7 +4372,7 @@
       },
       "description": {
         "localized": {
-          "en_US": "Kill a Frozen using an Ice Ball"
+          "en_US": "Kill a Frostbite using an Ice Ball"
         }
       },
       "actual_requirements": null,
